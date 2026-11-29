@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "regime": "ranging",
   "slots": 3,
   "cap_pct": 50,
   "signals": [
     {
-      "symbol": "FET/USDT",
-      "direction": "short",
-      "score": 0.287,
-      "momentum": -16.5,
-      "strategy": "momentum"
-    },
-    {
-      "symbol": "ETH/USDT",
-      "direction": "short",
-      "score": 0.274,
-      "momentum": -10.7,
-      "strategy": "momentum"
-    },
-    {
-      "symbol": "TRX/USDT",
-      "direction": "short",
-      "score": 0.272,
-      "momentum": -9.1,
-      "strategy": "momentum"
-    },
-    {
       "symbol": "OP/USDT",
       "direction": "short",
-      "score": 0.256,
-      "momentum": -22.9,
+      "score": 0.3,
+      "momentum": -26.0,
+      "strategy": "momentum"
+    },
+    {
+      "symbol": "DOT/USDT",
+      "direction": "short",
+      "score": 0.274,
+      "momentum": -21.1,
+      "strategy": "momentum"
+    },
+    {
+      "symbol": "ATOM/USDT",
+      "direction": "short",
+      "score": 0.235,
+      "momentum": -15.3,
+      "strategy": "momentum"
+    },
+    {
+      "symbol": "FET/USDT",
+      "direction": "short",
+      "score": 0.229,
+      "momentum": -21.6,
       "strategy": "momentum"
     }
   ]
