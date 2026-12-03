@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-02T16:10:02Z",
+  "timestamp": "2026-12-03T16:10:02Z",
   "dry_run": true,
   "regime": "ranging",
-  "portfolio": 2337.24,
-  "nav": 2.3372,
+  "portfolio": 2359.19,
+  "nav": 2.3592,
   "positions": [
     {
       "symbol": "DOT/USDT",
       "side": "short",
       "qty": 1862.969825,
       "entry": 0.722,
-      "current": 0.667,
-      "pnl_pct": 7.62
+      "current": 0.655,
+      "pnl_pct": 9.28
     }
   ],
   "opened": [],
