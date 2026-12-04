@@ -14316,6 +14316,12 @@
       "nav": 2.3592,
       "cash": 889.31,
       "total": 2359.19
+    },
+    {
+      "time": "2026-12-04T16:14:19Z",
+      "nav": 2.4762,
+      "cash": 888.91,
+      "total": 2476.16
     }
   ],
   "sim_trades": [
@@ -14849,14 +14855,14 @@
     }
   ],
   "sim_stats": {
-    "nav": 2.3592,
-    "total_return": 135.92,
-    "annual_return": 56.05,
-    "sharpe": 1.194,
+    "nav": 2.4762,
+    "total_return": 147.62,
+    "annual_return": 59.91,
+    "sharpe": 1.246,
     "max_drawdown": -36.88,
     "start": "2025-01-01",
-    "end": "2026-12-03",
-    "cash": 889.3116224136543,
+    "end": "2026-12-04",
+    "cash": 888.90810314964,
     "positions": 1,
     "total_trades": 48,
     "win_rate": 0.4166666666666667
