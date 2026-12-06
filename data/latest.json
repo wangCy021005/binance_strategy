@@ -14328,6 +14328,12 @@
       "nav": 2.6919,
       "cash": 888.5,
       "total": 2691.86
+    },
+    {
+      "time": "2026-12-06T16:14:21Z",
+      "nav": 2.5789,
+      "cash": 1031.2,
+      "total": 2578.92
     }
   ],
   "sim_trades": [
@@ -14858,19 +14864,30 @@
       "pnl_pct": -10.62,
       "reason": "硬止损 -10.6%",
       "strategy": "momentum"
+    },
+    {
+      "time": "2026-12-06T16:14:21Z",
+      "symbol": "DOT/USDT",
+      "side": "close_short",
+      "entry": 0.722,
+      "exit": 0.536,
+      "pnl": 346.5124,
+      "pnl_pct": 25.76,
+      "reason": "超时平仓",
+      "strategy": "momentum"
     }
   ],
   "sim_stats": {
-    "nav": 2.6919,
-    "total_return": 169.19,
-    "annual_return": 66.86,
-    "sharpe": 1.331,
+    "nav": 2.5789,
+    "total_return": 157.89,
+    "annual_return": 63.08,
+    "sharpe": 1.28,
     "max_drawdown": -36.88,
     "start": "2025-01-01",
-    "end": "2026-12-05",
-    "cash": 888.5045838856258,
+    "end": "2026-12-06",
+    "cash": 1031.198173226575,
     "positions": 1,
-    "total_trades": 48,
-    "win_rate": 0.4166666666666667
+    "total_trades": 49,
+    "win_rate": 0.42857142857142855
   }
 }
