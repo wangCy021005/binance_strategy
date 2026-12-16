@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-15T16:10:02Z",
+  "timestamp": "2026-12-16T16:10:02Z",
   "dry_run": true,
   "regime": "crisis",
-  "portfolio": 2725.64,
-  "nav": 2.7256,
+  "portfolio": 2779.02,
+  "nav": 2.779,
   "positions": [
     {
       "symbol": "DOGE/USDT",
       "side": "short",
       "qty": 31305.135424,
       "entry": 0.04944,
-      "current": 0.04462,
-      "pnl_pct": 9.75
+      "current": 0.0429,
+      "pnl_pct": 13.23
     }
   ],
   "opened": [],
