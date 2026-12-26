@@ -14448,6 +14448,12 @@
       "nav": 2.5501,
       "cash": 1022.38,
       "total": 2550.07
+    },
+    {
+      "time": "2026-12-26T16:12:39Z",
+      "nav": 2.5742,
+      "cash": 1029.3,
+      "total": 2574.19
     }
   ],
   "sim_trades": [
@@ -14989,19 +14995,30 @@
       "pnl_pct": 25.76,
       "reason": "超时平仓",
       "strategy": "momentum"
+    },
+    {
+      "time": "2026-12-26T16:12:39Z",
+      "symbol": "DOGE/USDT",
+      "side": "close_short",
+      "entry": 0.04944,
+      "exit": 0.04927,
+      "pnl": 5.3219,
+      "pnl_pct": 0.34,
+      "reason": "超时平仓",
+      "strategy": "momentum"
     }
   ],
   "sim_stats": {
-    "nav": 2.5501,
-    "total_return": 155.01,
-    "annual_return": 60.1,
-    "sharpe": 1.243,
+    "nav": 2.5742,
+    "total_return": 157.42,
+    "annual_return": 60.76,
+    "sharpe": 1.252,
     "max_drawdown": -36.88,
     "start": "2025-01-01",
-    "end": "2026-12-25",
-    "cash": 1022.376135622924,
+    "end": "2026-12-26",
+    "cash": 1029.3039723103172,
     "positions": 1,
-    "total_trades": 49,
-    "win_rate": 0.42857142857142855
+    "total_trades": 50,
+    "win_rate": 0.44
   }
 }
