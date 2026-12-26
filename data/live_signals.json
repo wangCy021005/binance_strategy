@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "regime": "ranging",
   "slots": 3,
   "cap_pct": 50,
   "signals": [
     {
-      "symbol": "XRP/USDT",
+      "symbol": "AAVE/USDT",
       "direction": "short",
-      "score": 0.3,
-      "momentum": -36.0,
-      "strategy": "momentum"
-    },
-    {
-      "symbol": "LINK/USDT",
-      "direction": "short",
-      "score": 0.255,
-      "momentum": -25.9,
+      "score": 0.281,
+      "momentum": -22.0,
       "strategy": "momentum"
     },
     {
       "symbol": "DOT/USDT",
       "direction": "short",
-      "score": 0.252,
-      "momentum": -34.0,
+      "score": 0.277,
+      "momentum": -40.3,
       "strategy": "momentum"
     },
     {
-      "symbol": "AVAX/USDT",
+      "symbol": "ETH/USDT",
       "direction": "short",
-      "score": 0.249,
-      "momentum": -18.1,
+      "score": 0.259,
+      "momentum": -36.8,
+      "strategy": "momentum"
+    },
+    {
+      "symbol": "LINK/USDT",
+      "direction": "short",
+      "score": 0.252,
+      "momentum": -33.7,
       "strategy": "momentum"
     }
   ]
