@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-29T16:10:02Z",
+  "timestamp": "2026-12-30T16:10:02Z",
   "dry_run": true,
   "regime": "ranging",
-  "portfolio": 2573.78,
-  "nav": 2.5738,
+  "portfolio": 2576.1,
+  "nav": 2.5761,
   "positions": [
     {
       "symbol": "AAVE/USDT",
       "side": "short",
       "qty": 16.372222,
       "entry": 94.36,
-      "current": 94.3,
-      "pnl_pct": 0.06
+      "current": 94.13,
+      "pnl_pct": 0.24
     }
   ],
   "opened": [],
