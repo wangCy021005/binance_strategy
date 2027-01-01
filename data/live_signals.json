@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "regime": "ranging",
   "slots": 3,
   "cap_pct": 50,
   "signals": [
     {
-      "symbol": "OP/USDT",
+      "symbol": "AVAX/USDT",
       "direction": "short",
       "score": 0.3,
-      "momentum": -32.8,
+      "momentum": -26.8,
       "strategy": "momentum"
     },
     {
-      "symbol": "FET/USDT",
+      "symbol": "ATOM/USDT",
       "direction": "short",
-      "score": 0.265,
-      "momentum": -56.9,
+      "score": 0.3,
+      "momentum": -39.0,
       "strategy": "momentum"
     },
     {
-      "symbol": "DOT/USDT",
+      "symbol": "SOL/USDT",
       "direction": "short",
-      "score": 0.231,
-      "momentum": -38.4,
+      "score": 0.285,
+      "momentum": -45.2,
       "strategy": "momentum"
     },
     {
-      "symbol": "LINK/USDT",
+      "symbol": "ADA/USDT",
       "direction": "short",
-      "score": 0.23,
-      "momentum": -34.3,
+      "score": 0.272,
+      "momentum": -41.7,
       "strategy": "momentum"
     }
   ]
